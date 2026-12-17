@@ -1,0 +1,9 @@
+{
+  "name": "FocusFlow — Subject Study Hub",
+  "short_name": "FocusFlow",
+  "description": "Timed focus sessions, study checklists, subject progress, and offline mnemonics.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19"
+}
